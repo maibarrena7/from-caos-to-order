@@ -101,7 +101,7 @@
     code span.vs { color: #9ecbff; } /* VerbatimString */
     code span.wa { color: #ff5555; } /* Warning */
   </style>
-  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-82ad4532ed0f8fe5fee716419768b19c.css">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-8fdbd89b0a76339a01555654dbf61d12.css">
   <link href="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -288,6 +288,24 @@ Maité A. Barrena
 <p>Principio clave: el crudo nunca se modifica. Todo lo que cambia queda escrito en <code>01_limpieza.R</code>, que funciona como documentación ejecutable de la limpieza.</p>
 <p>Por qué separar en varios scripts y no uno solo: cada uno tiene una sola responsabilidad, se puede revisar por separado y, si cambia la figura, no hace falta rehacer la limpieza.</p>
 <p>Para proyectos grandes existen herramientas que automatizan esto y solo rehacen lo que cambió, como el paquete <code>targets</code> en R. Para empezar, scripts numerados alcanzan.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section class="slide level2 figura">
+<h2>Datos + código = resultados</h2>
+
+<img data-src="../../assets/img/turing-way/reproducible-journey.png" alt="Un camino verde que sube una montaña pasando por círculos de datos, código y herramientas, hasta una persona que presenta sus resultados en la cima." class="r-stretch"><p><span class="credito">Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados para fondo oscuro. <a href="https://doi.org/10.5281/zenodo.3332807">doi.org/10.5281/zenodo.3332807</a></span></p>
+<aside class="notes">
+<p>El camino reproducible: si comparto los datos, el código y las herramientas, cualquier persona puede llegar a los mismos resultados. Es lo que vamos a hacer hoy con el flujo en tres pasos.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -530,13 +548,14 @@ Maité A. Barrena
           display:block!important;
       }</style></aside>
 </section>
-<section class="slide level2 smaller">
+<section class="slide level2 smaller creditos">
 <h2>Créditos</h2>
 <ul>
 <li>LMU Open Science Center. <em>Introduction to Quarto</em>. <a href="https://lmu-osc.github.io/introduction-to-Quarto/" class="uri">https://lmu-osc.github.io/introduction-to-Quarto/</a> (CC BY-SA 4.0).</li>
 <li>LMU Open Science Center. <em>Readable Code</em>. <a href="https://lmu-osc.github.io/training/reproducible-processes/readable-code.html" class="uri">https://lmu-osc.github.io/training/reproducible-processes/readable-code.html</a> (CC BY-SA 4.0).</li>
 <li>Wilson, G. et al.&nbsp;(2017). Good enough practices in scientific computing. <em>PLOS Computational Biology</em>, 13(6), e1005510.</li>
 <li>The Turing Way Community (2022). <em>The Turing Way</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.3233853" class="uri">https://doi.org/10.5281/zenodo.3233853</a></li>
+<li>The Turing Way Community &amp; Scriberia. <em>Illustrations from The Turing Way: Shared under CC-BY 4.0 for reuse</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.3332807" class="uri">https://doi.org/10.5281/zenodo.3332807</a>. Ilustraciones adaptadas al fondo oscuro.</li>
 </ul>
 <p>Este material se distribuye bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>.</p>
 

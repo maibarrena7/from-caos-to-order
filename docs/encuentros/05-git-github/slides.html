@@ -35,7 +35,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-82ad4532ed0f8fe5fee716419768b19c.css">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-8fdbd89b0a76339a01555654dbf61d12.css">
   <link href="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -224,6 +224,24 @@ Maité A. Barrena
           display:block!important;
       }</style></aside>
 </section>
+<section class="slide level2 figura">
+<h2>Sin y con control de versiones</h2>
+
+<img data-src="../../assets/img/turing-way/version-control.png" alt="A la izquierda, dos personas confundidas revolviendo una caja llena de archivos llamados final y final2; a la derecha, una persona tranquila con un archivero ordenado por versiones." class="r-stretch"><p><span class="credito">Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados para fondo oscuro. <a href="https://doi.org/10.5281/zenodo.3332807">doi.org/10.5281/zenodo.3332807</a></span></p>
+<aside class="notes">
+<p>La caja de la izquierda es nuestra carpeta con final_v2_DEFINITIVO. El archivero de la derecha es Git: cada versión queda guardada, con fecha y con un mensaje que dice qué cambió, y se puede volver a cualquiera.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
 <section class="slide level2">
 <h2>Git y GitHub no son lo mismo</h2>
 <div class="columns">
@@ -354,6 +372,24 @@ Maité A. Barrena
 <li>Un repositorio privado tampoco es lugar para documentos sensibles: lo pueden ver colaboradores, y si algún día se hace público, se ve todo el historial.</li>
 <li>Lo que entra al historial queda en el historial, aunque después se borre el archivo. Por eso el <code>.gitignore</code> va antes del primer commit. Si alguna vez se sube una contraseña por error, hay que cambiar la contraseña: borrarla del repo no alcanza.</li>
 </ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section class="slide level2 figura">
+<h2>Los datos personales no se suben</h2>
+
+<img data-src="../../assets/img/turing-way/private-data.png" alt="Un aljibe con un candado y un cartel de datos privados; al lado, la frase: las personas merecen dignidad, autonomía, privacidad, derechos y consentimiento." class="r-stretch"><p><span class="credito">Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados para fondo oscuro. <a href="https://doi.org/10.5281/zenodo.3332807">doi.org/10.5281/zenodo.3332807</a></span></p>
+<aside class="notes">
+<p>Antes del .gitignore, la parte ética: los datos de personas (encuestas, entrevistas, DNI) nunca van a un repositorio público. Que el código sea abierto no significa que todo deba serlo.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -589,12 +625,13 @@ outputs/
           display:block!important;
       }</style></aside>
 </section>
-<section class="slide level2 smaller">
+<section class="slide level2 smaller creditos">
 <h2>Créditos</h2>
 <ul>
 <li>Von Grebmer zu Wolfsthurn, S., Edelsbrunner, P., Ihle, M. &amp; Schönbrodt, F. (2026). <em>Introduction to version control with Git in RStudio</em> [Quarto slides]. LMU Open Science Center. <a href="https://lmu-osc.github.io/slides-git/slides-git-revealjs.html" class="uri">https://lmu-osc.github.io/slides-git/slides-git-revealjs.html</a> (CC BY-SA 4.0).</li>
 <li>LMU Open Science Center. <em>Introduction to Version Control within RStudio</em>. <a href="https://lmu-osc.github.io/Introduction-RStudio-Git-GitHub/" class="uri">https://lmu-osc.github.io/Introduction-RStudio-Git-GitHub/</a> (CC BY-SA 4.0).</li>
 <li>Bryan, J. <em>Happy Git and GitHub for the useR</em>. <a href="https://happygitwithr.com" class="uri">https://happygitwithr.com</a></li>
+<li>The Turing Way Community &amp; Scriberia. <em>Illustrations from The Turing Way: Shared under CC-BY 4.0 for reuse</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.3332807" class="uri">https://doi.org/10.5281/zenodo.3332807</a>. Ilustraciones adaptadas al fondo oscuro.</li>
 </ul>
 <p>Este material se distribuye bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>.</p>
 

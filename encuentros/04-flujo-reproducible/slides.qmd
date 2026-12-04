@@ -77,6 +77,17 @@ Para proyectos grandes existen herramientas que automatizan esto y solo rehacen 
 :::
 
 
+## Datos + código = resultados {.figura}
+
+![](../../assets/img/turing-way/reproducible-journey.png){fig-alt="Un camino verde que sube una montaña pasando por círculos de datos, código y herramientas, hasta una persona que presenta sus resultados en la cima."}
+
+[Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados para fondo oscuro. [doi.org/10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)]{.credito}
+
+::: notes
+El camino reproducible: si comparto los datos, el código y las herramientas, cualquier persona puede llegar a los mismos resultados. Es lo que vamos a hacer hoy con el flujo en tres pasos.
+:::
+
+
 ## La limpieza se hace con código {.smaller}
 
 :::: {.columns}
@@ -247,11 +258,12 @@ Aviso que el próximo encuentro es Git: que instalen GitHub Desktop y creen su c
 :::
 
 
-## Créditos {.smaller}
+## Créditos {.smaller .creditos}
 
 - LMU Open Science Center. *Introduction to Quarto*. <https://lmu-osc.github.io/introduction-to-Quarto/> (CC BY-SA 4.0).
 - LMU Open Science Center. *Readable Code*. <https://lmu-osc.github.io/training/reproducible-processes/readable-code.html> (CC BY-SA 4.0).
 - Wilson, G. et al. (2017). Good enough practices in scientific computing. *PLOS Computational Biology*, 13(6), e1005510.
 - The Turing Way Community (2022). *The Turing Way*. Zenodo. <https://doi.org/10.5281/zenodo.3233853>
+- The Turing Way Community & Scriberia. *Illustrations from The Turing Way: Shared under CC-BY 4.0 for reuse*. Zenodo. <https://doi.org/10.5281/zenodo.3332807>. Ilustraciones adaptadas al fondo oscuro.
 
 Este material se distribuye bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).

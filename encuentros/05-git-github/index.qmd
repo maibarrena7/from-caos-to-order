@@ -5,6 +5,12 @@ resources:
   - gitignore-plantilla.txt
 ---
 
+::: ilustracion
+![](../../assets/img/turing-way/version-control.png){fig-alt="Personas confundidas con una caja de archivos final y final2, frente a una persona tranquila con un archivero ordenado por versiones."}
+
+[Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados. [doi.org/10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)]{.credito}
+:::
+
 ::: {.callout-note}
 ## Diapositivas
 [Abrir las diapositivas del encuentro](slides.qmd){target="_blank"} (en pantalla completa con la tecla [F]{.hl}).

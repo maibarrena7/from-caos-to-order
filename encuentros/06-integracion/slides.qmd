@@ -114,6 +114,17 @@ Logística:
 :::
 
 
+## Revisar juntos {.figura}
+
+![](../../assets/img/turing-way/code-review-directions-without-text-only.png){fig-alt="Dos canoas: en la de arriba, dos personas reman cada una para un lado; en la de abajo, reman juntas en la misma dirección."}
+
+[Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados para fondo oscuro. [doi.org/10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)]{.credito}
+
+::: notes
+La revisión entre pares funciona cuando remamos para el mismo lado: el objetivo no es encontrar errores para criticar, sino que el proyecto del compañero llegue a buen puerto.
+:::
+
+
 ## Devolución
 
 ::: {.actividad}
@@ -194,6 +205,17 @@ Ejemplo concreto: muestro el repositorio de este mismo taller, que va a tener DO
 :::
 
 
+## ¿Archivar o publicar? {.figura}
+
+![](../../assets/img/turing-way/archive-or-publish.png){fig-alt="Una persona con un carro de datos frente a un camino con carteles: repositorio, licencia, documentación, derechos de acceso y acuerdos."}
+
+[Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados para fondo oscuro. [doi.org/10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)]{.credito}
+
+::: notes
+El camino para compartir: elegir un repositorio, ponerle una licencia, documentar y definir quién puede acceder. Es el mapa del siguiente escalón.
+:::
+
+
 ## Mi compromiso
 
 ::: {.actividad}
@@ -245,12 +267,13 @@ Si hay tiempo, foto grupal (con permiso de todos) para el informe.
 :::
 
 
-## Créditos {.smaller}
+## Créditos {.smaller .creditos}
 
 - LMU Open Science Center. *Code Publishing*. <https://lmu-osc.github.io/code-publishing/> (CC BY-SA 4.0).
 - LMU Open Science Center. *FAIR Data Management*. <https://lmu-osc.github.io/FAIR-Data-Management/> (CC BY-SA 4.0).
 - LMU Open Science Center. *Introduction to {renv}*. <https://lmu-osc.github.io/introduction-to-renv/> (CC BY-SA 4.0).
 - Wilson, G. et al. (2017). Good enough practices in scientific computing. *PLOS Computational Biology*, 13(6), e1005510.
 - Ley 26.899 (2013). Repositorios digitales institucionales de acceso abierto. República Argentina.
+- The Turing Way Community & Scriberia. *Illustrations from The Turing Way: Shared under CC-BY 4.0 for reuse*. Zenodo. <https://doi.org/10.5281/zenodo.3332807>. Ilustraciones adaptadas al fondo oscuro.
 
 Este material se distribuye bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).

@@ -1,193 +1,183 @@
 /*-- scss:defaults --*/
 // =============================================================================
-// Tema de slides "Del caos al orden"
-// Verde petróleo + arena + turquesa. Títulos en League Spartan, con franjas.
-// Para destacar: resaltador [texto]{.hl} o *itálica* en los títulos (sale en franja turquesa).
+// Tema de slides "Del caos al orden" · Trazo marino
+// Azul de fondo de mar + crema + verde menta. Títulos con letra de marcador.
+// Para destacar: resaltador [texto]{.hl} o *itálica* en los títulos (sale en verde).
+// Estilo adaptado de las ilustraciones de Scriberia para The Turing Way (CC BY 4.0).
 // =============================================================================
 
 // ---- Paleta ------------------------------------------------------------------
-$petroleo:       #0B3D3A;
-$petroleo-2:     #0F4743;
-$petroleo-osc:   #072B29;
-$linea:          #2A5E59;
-$arena:          #F2EBDD;
-$texto-suave:    #B9CFCA;
-$turquesa:       #7FD1C3;
-$turquesa-claro: #B5E8DF;
-$coral:          #FF9B85;
-$amarillo:       #F2D27A;
-$lila:           #C9C2EE;
-$rosa:           #F7B8A8;
-$durazno:        #F6CDB4;
+$mar:         #0D2A3A;
+$mar-2:       #12364A;
+$mar-osc:     #0A2130;
+$linea:       #2B5468;
+$crema:       #F3EFE6;
+$texto-suave: #A9BCC6;
+$menta:       #4CD49A;
+$menta-clara: #8DE8BE;
+$coral:       #FF9B85;
+$amarillo:    #F2D27A;
+$lila:        #C9C2EE;
+$rosa:        #F7B8A8;
+$durazno:     #F6CDB4;
 
 // ---- Tipografías -------------------------------------------------------------
-$titulos: '"League Spartan"', system-ui, sans-serif;
-$sans:    '"Work Sans"', system-ui, sans-serif;
-$mono:    '"JetBrains Mono"', ui-monospace, monospace;
+$marcador: Kalam, "Comic Neue", cursive;
+$sans:     "Work Sans", system-ui, sans-serif;
+$mono:     "JetBrains Mono", ui-monospace, monospace;
 
-$body-bg: $petroleo;
-$body-color: $arena;
-$link-color: $turquesa;
-$presentation-heading-color: $arena;
-$presentation-heading-font: $titulos;
+$body-bg: $mar;
+$body-color: $crema;
+$link-color: $menta;
+$presentation-heading-color: $crema;
+$presentation-heading-font: $marcador;
 $presentation-heading-font-weight: 700;
 $presentation-heading-line-height: 1.1;
 $presentation-font-size-root: 32px;
 $font-family-sans-serif: $sans;
 $font-family-monospace: $mono;
-$code-block-bg: $petroleo-osc;
-$code-color: $turquesa-claro;
-$selection-bg: $turquesa;
+$code-block-bg: $mar-osc;
+$code-color: $menta-clara;
+$selection-bg: $menta;
 $table-border-color: $linea;
 
 /*-- scss:rules --*/
-@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800&family=Work+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Work+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
 
-// ---- Fondo: textura suave de piedra -------------------------------------------
-.reveal-viewport { background: $petroleo; }
-.reveal-viewport::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc4MDAnIGhlaWdodD0nODAwJz48ZmlsdGVyIGlkPSdwJz48ZmVUdXJidWxlbmNlIHR5cGU9J2ZyYWN0YWxOb2lzZScgYmFzZUZyZXF1ZW5jeT0nMC4wMTEnIG51bU9jdGF2ZXM9JzUnIHNlZWQ9JzcnIHN0aXRjaFRpbGVzPSdzdGl0Y2gnLz48ZmVDb2xvck1hdHJpeCB0eXBlPSdtYXRyaXgnIHZhbHVlcz0nMCAwIDAgMCAwLjAyICAwIDAgMCAwIDAuMTYgIDAgMCAwIDAgMC4xNSAgMCAwIDAgMS42IC0wLjU1Jy8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9JzEwMCUnIGhlaWdodD0nMTAwJScgZmlsdGVyPSd1cmwoI3ApJy8+PC9zdmc+");
-  background-size: 800px 800px;
-}
+.reveal-viewport { background: $mar; }
 
 .reveal { font-weight: 400; }
 .reveal strong, .reveal b { font-weight: 600; }
-.reveal p, .reveal li { line-height: 1.5; }
+.reveal p, .reveal li { line-height: 1.45; }
 
-// Títulos: lo escrito en *itálica* sale en franja turquesa
-.reveal h1, .reveal h2, .reveal h3 { font-weight: 700; letter-spacing: -0.005em; }
-.reveal h2 { font-size: 1.6em; margin-bottom: 0.7em; }
-.reveal .slides section:not(.seccion) > h2:first-child { margin-top: 1em; }
-.reveal h1 em, .reveal h2 em, .reveal h3 em {
-  font-style: normal; background: $turquesa; color: $petroleo; padding: 0.08em 0.22em 0;
-  -webkit-box-decoration-break: clone; box-decoration-break: clone;
-}
+// Títulos: lo escrito en *itálica* sale en verde
+.reveal h1, .reveal h2, .reveal h3 { font-weight: 700; }
+.reveal h2 { font-size: 1.55em; margin-bottom: 0.6em; }
+.reveal .slides section:not(.seccion) > h2:first-child { margin-top: 0.9em; }
+.reveal h1 em, .reveal h2 em, .reveal h3 em { font-style: normal; color: $menta; }
 
 // ---- Etiqueta arriba a la izquierda (el "footer") y número de slide --------
 .reveal .footer {
-  top: 26px !important; bottom: auto !important; left: 64px !important; right: auto !important;
-  width: auto !important; text-align: left !important; font-family: $titulos; font-weight: 700;
-  font-size: 15px !important; letter-spacing: 0.08em; text-transform: uppercase; color: $turquesa;
+  top: 22px !important; bottom: auto !important; left: 56px !important; right: auto !important;
+  width: auto !important; text-align: left !important; font-family: $marcador; font-weight: 700;
+  font-size: 17px !important; color: $menta;
 }
 .reveal .slide-number {
-  top: 22px; bottom: auto; right: 48px;
-  font-family: $titulos; font-weight: 600; font-size: 15px;
+  top: 22px; bottom: auto !important; right: 44px; height: auto !important;
+  font-family: $sans; font-weight: 500; font-size: 15px;
   color: $texto-suave; background: transparent;
 }
 .reveal .slide-number a { color: $texto-suave; }
 
-// ---- Slide de título: el título en franja arena ------------------------------
-.reveal .quarto-title-block .title {
-  display: inline; font-size: 2.3em; font-weight: 800; text-transform: uppercase; line-height: 1.35;
-  background: $arena; color: $petroleo; padding: 0.1em 0.3em 0;
-  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+// ---- Slide de título ---------------------------------------------------------
+.reveal .quarto-title-block .title { font-size: 2.3em; font-weight: 700; line-height: 1.05; color: $crema; }
+.reveal .quarto-title-block .title::after,
+.reveal .slides section.seccion h2::after {
+  content: ""; display: block; width: 5em; max-width: 70%; height: 0.32em; margin-top: 0.15em;
+  background: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjQnIHZpZXdCb3g9JzAgMCAzMDAgMjQnPjxwYXRoIGQ9J000IDE0IEMgNTAgNCwgOTUgMjIsIDE1MCAxMiBTIDI1MCA2LCAyOTYgMTMnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzRDRDQ5QScgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48L3N2Zz4=") no-repeat left center / 100% 100%;
 }
-.reveal .quarto-title-block .subtitle {
-  font-family: $titulos; font-weight: 700; font-size: 0.7em; letter-spacing: 0.06em; text-transform: uppercase;
-  color: $turquesa; margin-top: 1.2em;
-}
+.reveal .quarto-title-block .subtitle { font-family: $marcador; font-weight: 700; font-size: 0.8em; color: $menta; margin-top: 0.8em; }
 .reveal .quarto-title-block .quarto-title-author-name { font-family: $sans; font-size: 0.7em; color: $texto-suave; }
 
-// ---- Slides de sección: franja arena en mayúsculas ----------------------------
-.reveal .slides section.seccion h2 {
-  display: inline; font-size: 2.4em; font-weight: 800; text-transform: uppercase; line-height: 1.35;
-  background: $arena; color: $petroleo; padding: 0.1em 0.3em 0;
-  -webkit-box-decoration-break: clone; box-decoration-break: clone;
-}
-.reveal .slides section.seccion h2 em { padding: 0.1em 0.3em 0; margin-left: -0.3em; }
+// ---- Slides de sección --------------------------------------------------------
+.reveal .slides section.seccion h2 { font-size: 2.6em; text-align: left; color: $crema; }
+
+// ---- Slides con una ilustración de The Turing Way --------------------------
+.reveal .slides section.figura { text-align: center; }
+.reveal .slides section.figura > h2 { text-align: left; }
+.reveal .slides section.figura img { max-height: 440px; width: auto; margin: 0 auto; box-shadow: none; }
+.reveal .slides section.figura p { margin: 0; }
+.reveal .credito { display: block; font-family: $sans; font-size: 0.42em; line-height: 1.35; color: $texto-suave; margin-top: 0.5em; text-align: center; }
+.reveal .credito a { color: $texto-suave; }
 
 // ---- Resaltadores ------------------------------------------------------------
 // Uso:  [texto]{.hl}  [texto]{.hl-rosa}  [texto]{.hl-amarillo}  [texto]{.hl-lila}  [texto]{.hl-beige}
 %resaltador {
-  color: $petroleo;
+  color: $mar;
   padding: 0.02em 0.28em;
+  border-radius: 0.15em;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
   font-weight: 500;
 }
-.hl          { @extend %resaltador; background: $turquesa; }
+.hl          { @extend %resaltador; background: $menta; }
 .hl-rosa     { @extend %resaltador; background: $rosa; }
 .hl-amarillo { @extend %resaltador; background: $amarillo; }
 .hl-lila     { @extend %resaltador; background: $lila; }
 .hl-durazno  { @extend %resaltador; background: $durazno; }
-.hl-beige    { @extend %resaltador; background: $arena; }
-[class^="hl"] code { color: $petroleo; background: transparent; }
+.hl-beige    { @extend %resaltador; background: $crema; }
+[class^="hl"] code { color: $mar; background: transparent; }
 
 // Subtítulos de columna
-.subtitulo {
-  display: inline-block; font-family: $titulos; font-weight: 700; font-size: 0.65em; letter-spacing: 0.06em;
-  text-transform: uppercase; color: $turquesa; margin-bottom: 0.4em;
-}
+.subtitulo { display: inline-block; font-family: $marcador; font-weight: 700; font-size: 0.75em; color: $menta; margin-bottom: 0.3em; }
 
 // ---- Caja de actividad -----------------------------------------------------
 .actividad {
-  background: $petroleo-2;
-  border: 1px solid $linea;
-  border-left: 5px solid $turquesa;
-  padding: 0.7em 1em;
+  background: $mar-2;
+  border: 2px solid $linea;
+  border-radius: 14px;
+  padding: 0.6em 1em;
   margin-top: 0.5em;
 }
-.etiqueta { font-family: $titulos; font-weight: 800; font-size: 0.75em; letter-spacing: 0.06em; text-transform: uppercase; color: $turquesa; }
+.etiqueta { font-family: $marcador; font-weight: 700; font-size: 0.85em; color: $menta; }
 
 // Reloj de la actividad
 .tiempo {
-  display: inline-block; background: $arena; color: $petroleo;
-  padding: 0.1em 0.6em 0; font-family: $titulos; font-weight: 700; font-size: 0.6em;
+  display: inline-block; border: 2px solid $menta; color: $menta; background: transparent;
+  border-radius: 999px; padding: 0.02em 0.6em; font-family: $marcador; font-weight: 700; font-size: 0.6em;
   vertical-align: middle; margin-left: 0.4em;
 }
 
 // Ejemplos buenos / malos
-.bien { color: $turquesa; }
+.bien { color: $menta; }
 .mal  { color: $coral; text-decoration: line-through; }
 
 // Cita de la fuente
-.fuente {
-  display: block; margin-top: 1.4em; font-family: $sans; font-size: 0.5em;
-  line-height: 1.4; color: $texto-suave;
-}
+.fuente { display: block; margin-top: 1.2em; font-family: $sans; font-size: 0.48em; line-height: 1.4; color: $texto-suave; }
 
 // ---- Código y árboles de carpetas -------------------------------------------
-.reveal pre { font-size: 0.62em; line-height: 1.4; box-shadow: none; border: 1px solid $linea; }
-.reveal pre code, .reveal div.sourceCode pre code { font-size: 1em !important; line-height: 1.4; background: $petroleo-osc; color: $arena; }
-.reveal div.sourceCode { background: $petroleo-osc; border: none; }
-.reveal code { color: $turquesa-claro; font-family: $mono; }
-.reveal pre code span.co { color: #7FA39D; font-style: italic; }
+.reveal pre { font-size: 0.6em; line-height: 1.4; box-shadow: none; border: 1px solid $linea; border-radius: 8px; }
+.reveal pre code, .reveal div.sourceCode pre code { font-size: 1em !important; line-height: 1.4; background: $mar-osc; color: $crema; }
+.reveal div.sourceCode { background: $mar-osc; border: none; }
+.reveal code { color: $menta-clara; font-family: $mono; }
+.reveal pre code span.co { color: #8AA4B0; font-style: italic; }
 .reveal pre code span.st { color: $amarillo; }
-.reveal pre code span.fu { color: $turquesa; }
+.reveal pre code span.fu { color: $menta; }
 .reveal pre code span.dv, .reveal pre code span.fl { color: $coral; }
 .reveal pre code span.kw, .reveal pre code span.ot { color: $lila; }
 .reveal pre code span.at { color: $rosa; }
 .reveal .code-with-copy .code-copy-button { color: $texto-suave; }
 
 // ---- Tablas -------------------------------------------------------------------
-.reveal table th {
-  font-family: $titulos; font-size: 0.65em; letter-spacing: 0.05em; text-transform: uppercase;
-  color: $turquesa; font-weight: 700; border-bottom: 2px solid $turquesa;
-}
+.reveal table th { font-family: $marcador; font-size: 0.75em; color: $menta; font-weight: 700; border-bottom: 2px solid $menta; }
 .reveal table td { border-bottom: 1px solid $linea; }
 
 // ---- Citas --------------------------------------------------------------------
 .reveal blockquote {
-  background: transparent; border-left: 5px solid $turquesa; box-shadow: none;
-  font-family: $titulos; font-weight: 500; font-style: normal; font-size: 1.15em; color: $arena; padding-left: 1em;
+  background: transparent; border-left: 4px solid $menta; box-shadow: none;
+  font-family: $marcador; font-style: normal; font-size: 1.1em; color: $crema; padding-left: 1em;
 }
 
 // ---- Escalera de la ciencia abierta --------------------------------------------
 .escalera { display: flex; align-items: flex-end; gap: 0.4em; height: 9em; margin: 0.6em 0; }
 .escalera > div {
-  flex: 1; background: $petroleo-2; border: 1px solid $linea; border-top: 4px solid $turquesa;
-  padding: 0.4em 0.55em; font-size: 0.58em; line-height: 1.35; color: $arena;
+  flex: 1; background: $mar-2; border: 2px solid $linea; border-top: 4px solid $menta;
+  border-radius: 10px 10px 0 0; padding: 0.4em 0.55em; font-size: 0.58em; line-height: 1.35; color: $crema;
 }
-.escalera .esc-t { font-family: $titulos; font-weight: 700; color: $arena; font-size: 1.45em; }
-.escalera em { font-family: $titulos; font-weight: 600; font-style: normal; font-size: 0.85em; letter-spacing: 0.05em; text-transform: uppercase; color: $turquesa; }
+.escalera .esc-t { font-family: $marcador; font-weight: 700; color: $crema; font-size: 1.45em; }
+.escalera em { font-family: $marcador; font-weight: 700; font-style: normal; font-size: 0.95em; color: $menta; }
 .escalera > div.fuera { border-top-color: $amarillo; }
 .escalera > div.fuera .esc-t { color: $amarillo; }
 
 // ---- Controles ---------------------------------------------------------------
-.reveal .progress { color: $turquesa; height: 3px; }
-.reveal .controls { color: $turquesa; }
+.reveal .progress { color: $menta; height: 3px; }
+.reveal .controls { color: $menta; }
+
+// ---- Slide de créditos: letra más chica para que entre todo ---------------
+.reveal .slides section.creditos li, .reveal .slides section.creditos p { font-size: 0.78em; line-height: 1.35; }
+.reveal .slides section.creditos li { margin-bottom: 0.15em; }
+
+// ---- Columnas: un poco de aire entre una y otra --------------------------
+.reveal .columns > .column { box-sizing: border-box; min-width: 0; }
+.reveal .columns > .column:not(:last-child) { padding-right: 0.8em; }
+.reveal .column pre { width: 100%; box-sizing: border-box; overflow-x: auto; }

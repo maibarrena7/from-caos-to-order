@@ -76,6 +76,17 @@ Sin metadatos, un conjunto de datos es una tabla de números que nadie puede int
 :::
 
 
+## Para que otros puedan reutilizarlo {.figura}
+
+![](../../assets/img/turing-way/fair-principles.png){fig-alt="Un edificio con las palabras FAIR Principles, rodeado de cuatro círculos: Findable, Accessible, Interoperable y Reusable."}
+
+[Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados para fondo oscuro. [doi.org/10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)]{.credito}
+
+::: notes
+Los principios FAIR (Wilkinson et al., 2016): datos encontrables, accesibles, interoperables y reutilizables. Hoy trabajamos sobre todo la R: sin documentación, nadie puede reutilizar los datos, aunque estén publicados. El README y el diccionario de datos son el primer paso.
+:::
+
+
 ## El README {.smaller}
 
 El primer archivo que alguien abre. Responde:
@@ -312,11 +323,12 @@ Cierre y pregunta de salida: "¿Qué información de tus datos está hoy solo en
 :::
 
 
-## Créditos {.smaller}
+## Créditos {.smaller .creditos}
 
 - LMU Open Science Center. *Data Documentation & Validation in R*. <https://lmu-osc.github.io/data-documentation-validation-R/> (CC BY-SA 4.0). Autoría: R. Gupta y M. Ihle.
 - Broman, K. W. & Woo, K. H. (2018). Data organization in spreadsheets. *The American Statistician*, 72(1), 2–10. <https://doi.org/10.1080/00031305.2017.1375989>
 - Wilson, G. et al. (2017). Good enough practices in scientific computing. *PLOS Computational Biology*, 13(6), e1005510.
 - The Turing Way Community (2022). *The Turing Way*. Zenodo. <https://doi.org/10.5281/zenodo.3233853>
+- The Turing Way Community & Scriberia. *Illustrations from The Turing Way: Shared under CC-BY 4.0 for reuse*. Zenodo. <https://doi.org/10.5281/zenodo.3332807>. Ilustraciones adaptadas al fondo oscuro.
 
 Este material se distribuye bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).

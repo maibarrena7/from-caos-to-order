@@ -5,6 +5,12 @@ resources:
   - desordenado.zip
 ---
 
+::: ilustracion
+![](../../assets/img/turing-way/file-management-digital.png){fig-alt="Una persona preocupada frente a la computadora y otra relajada en una hamaca: lo que creemos que implica ordenar un proyecto y lo que realmente implica."}
+
+[Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados. [doi.org/10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)]{.credito}
+:::
+
 ::: {.callout-note}
 ## Diapositivas
 [Abrir las diapositivas del encuentro](slides.qmd){target="_blank"} (en pantalla completa con la tecla [F]{.hl}).

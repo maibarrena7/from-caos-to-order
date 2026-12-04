@@ -85,6 +85,17 @@ Fuente: LMU, *Introduction to version control with Git in RStudio* (Von Grebmer 
 :::
 
 
+## Sin y con control de versiones {.figura}
+
+![](../../assets/img/turing-way/version-control.png){fig-alt="A la izquierda, dos personas confundidas revolviendo una caja llena de archivos llamados final y final2; a la derecha, una persona tranquila con un archivero ordenado por versiones."}
+
+[Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados para fondo oscuro. [doi.org/10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)]{.credito}
+
+::: notes
+La caja de la izquierda es nuestra carpeta con final_v2_DEFINITIVO. El archivero de la derecha es Git: cada versión queda guardada, con fecha y con un mensaje que dice qué cambió, y se puede volver a cualquiera.
+:::
+
+
 ## Git y GitHub no son lo mismo
 
 :::: {.columns}
@@ -180,6 +191,17 @@ Aclaraciones clave:
 
 - Un repositorio privado tampoco es lugar para documentos sensibles: lo pueden ver colaboradores, y si algún día se hace público, se ve todo el historial.
 - Lo que entra al historial queda en el historial, aunque después se borre el archivo. Por eso el `.gitignore` va antes del primer commit. Si alguna vez se sube una contraseña por error, hay que cambiar la contraseña: borrarla del repo no alcanza.
+:::
+
+
+## Los datos personales no se suben {.figura}
+
+![](../../assets/img/turing-way/private-data.png){fig-alt="Un aljibe con un candado y un cartel de datos privados; al lado, la frase: las personas merecen dignidad, autonomía, privacidad, derechos y consentimiento."}
+
+[Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados para fondo oscuro. [doi.org/10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)]{.credito}
+
+::: notes
+Antes del .gitignore, la parte ética: los datos de personas (encuestas, entrevistas, DNI) nunca van a un repositorio público. Que el código sea abierto no significa que todo deba serlo.
 :::
 
 
@@ -355,10 +377,11 @@ Recursos para seguir: *Happy Git and GitHub for the useR* (Jenny Bryan) y el tut
 :::
 
 
-## Créditos {.smaller}
+## Créditos {.smaller .creditos}
 
 - Von Grebmer zu Wolfsthurn, S., Edelsbrunner, P., Ihle, M. & Schönbrodt, F. (2026). *Introduction to version control with Git in RStudio* \[Quarto slides\]. LMU Open Science Center. <https://lmu-osc.github.io/slides-git/slides-git-revealjs.html> (CC BY-SA 4.0).
 - LMU Open Science Center. *Introduction to Version Control within RStudio*. <https://lmu-osc.github.io/Introduction-RStudio-Git-GitHub/> (CC BY-SA 4.0).
 - Bryan, J. *Happy Git and GitHub for the useR*. <https://happygitwithr.com>
+- The Turing Way Community & Scriberia. *Illustrations from The Turing Way: Shared under CC-BY 4.0 for reuse*. Zenodo. <https://doi.org/10.5281/zenodo.3332807>. Ilustraciones adaptadas al fondo oscuro.
 
 Este material se distribuye bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).

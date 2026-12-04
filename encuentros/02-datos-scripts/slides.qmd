@@ -45,6 +45,17 @@ Objetivos del encuentro. Hoy es el primer día en que se corre código, así que
 :::
 
 
+## De los datos crudos al paper {.figura}
+
+![](../../assets/img/turing-way/provenance.png){fig-alt="Una cinta transportadora lleva los datos crudos a datos procesados, de ahí al análisis y al paper; varias personas trabajan en cada etapa."}
+
+[Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados para fondo oscuro. [doi.org/10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)]{.credito}
+
+::: notes
+Concepto: procedencia (provenance), poder rastrear de dónde salió cada número del paper. Hoy armamos la cinta: datos crudos que no se tocan, scripts que los procesan y resultados que salen del código. Si la cinta está bien armada, cualquier resultado se puede rastrear hasta el dato original.
+:::
+
+
 ## "En mi compu funciona"
 
 ```r
@@ -318,11 +329,12 @@ Recuerdo: la tarea es crear un proyecto de RStudio para un trabajo propio. Es el
 :::
 
 
-## Créditos {.smaller}
+## Créditos {.smaller .creditos}
 
 - LMU Open Science Center. *Introduction to Version Control within RStudio*. <https://lmu-osc.github.io/Introduction-RStudio-Git-GitHub/> (CC BY-SA 4.0).
 - Bryan, J. (2017). *Project-oriented workflow*. Tidyverse blog. <https://www.tidyverse.org/blog/2017/12/workflow-vs-script/>
 - Müller, K. (2020). *here: A Simpler Way to Find Your Files*. <https://here.r-lib.org>
 - Wilson, G. et al. (2017). Good enough practices in scientific computing. *PLOS Computational Biology*, 13(6), e1005510.
+- The Turing Way Community & Scriberia. *Illustrations from The Turing Way: Shared under CC-BY 4.0 for reuse*. Zenodo. <https://doi.org/10.5281/zenodo.3332807>. Ilustraciones adaptadas al fondo oscuro.
 
 Este material se distribuye bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).

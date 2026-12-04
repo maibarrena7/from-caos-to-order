@@ -6,6 +6,12 @@ resources:
   - _plantillas/diccionario-plantilla.csv
 ---
 
+::: ilustracion
+![](../../assets/img/turing-way/fair-principles.png){fig-alt="Un edificio con las palabras FAIR Principles rodeado de los cuatro principios: encontrable, accesible, interoperable y reutilizable."}
+
+[Ilustración: Scriberia para The Turing Way, CC BY 4.0. Adaptada: fondo transparente y colores aclarados. [doi.org/10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)]{.credito}
+:::
+
 ::: {.callout-note}
 ## Diapositivas
 [Abrir las diapositivas del encuentro](slides.qmd){target="_blank"} (en pantalla completa con la tecla [F]{.hl}).
